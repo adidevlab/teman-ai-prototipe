@@ -1,14 +1,11 @@
 import OpenAI from "openai";
 
 const openai = new OpenAI({
-  apiKey: process.env.CLOUDFLARE_API_TOKEN,
-  baseURL:
-    "https://gateway.ai.cloudflare.com/v1/d7d113f11e0e1ee098e82a1174a007c6/default/compat",
+  apiKey: process.env.OPENAI_API_KEY,
 });
 
-export const AI_MODEL = process.env.AI_MODEL || "gpt-4o-mini";
-export const EMBEDDING_MODEL =
-  process.env.EMBEDDING_MODEL || "text-embedding-3-small";
+export const AI_MODEL: string = process.env.AI_MODEL!;
+export const EMBEDDING_MODEL: string = process.env.EMBEDDING_MODEL!;
 
 export async function generateEmbedding(text: string): Promise<number[]> {
   const response = await openai.embeddings.create({
