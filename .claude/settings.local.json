@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npm show:*)",
+      "Bash(npx drizzle-kit:*)",
+      "Bash(node -r dotenv/config scripts/setup-db.js)",
+      "Bash(npx tsc:*)",
+      "Bash(npm ls:*)",
+      "Bash(npm uninstall:*)"
+    ]
+  }
+}
